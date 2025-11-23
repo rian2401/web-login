@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay muted loop id="backgroundVideo">
+        <source src="https://assets.mixkit.co/videos/18140/18140-720.mp4" type="video/mp4">
+        <!-- Fallback jika video tidak didukung -->
+        <img src="fallback-image.jpg" alt="Background" style="width: 100%; height: 100vh; object-fit: cover;">
+    </video>
+    
+    <div class="overlay"></div>
+    
+    <div class="login-container">
+        <h2>Welcome Back</h2>
+        <p>Please log in to continue</p>
+        <form id="loginForm">
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            </div>
+            <button type="submit" id="loginBtn"><b>Login</b></button>
+        </form>
+        <p id="errorMessage"></p>
+        <p id="successMessage"></p>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

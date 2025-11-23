@@ -1,0 +1,146 @@
+/* Reset dan font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden; /* Mencegah scroll */
+}
+
+/* Video background */
+#backgroundVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Overlay semi-transparan untuk kontras */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+/* Container login */
+.login-container {
+    position: relative;
+    z-index: 1;
+    background: rgba(212, 221, 221, 0);
+    backdrop-filter: blur(100%); /* Efek blur modern */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgb(38, 145, 190);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+    margin: 10vh auto; /* Pusatkan vertikal */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    color: #09c7f7f5;
+    margin-bottom: 10px;
+    font-size: 2em;
+}
+
+p {
+    color: #3e99a9a4;
+    margin-bottom: 20px;
+}
+
+/* Input groups */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #09d7f3;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #1f9ae6;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: #4CAF50;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+    outline: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #06c0f9, #045992);
+    color: rgb(1, 14, 23);
+    box-shadow:#1f9ae6;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(23, 22, 22, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Pesan error/sukses */
+#errorMessage, #successMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#errorMessage {
+    color: #f44336;
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+#successMessage {
+    color: #4CAF50;
+}
+
+/* Responsivitas */
+@media (max-width: 600px) {
+    .login-container {
+        margin: 5vh 20px;
+        padding: 20px;
+    }
+    h2 { font-size: 1.5em; }
+}
